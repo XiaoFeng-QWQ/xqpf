@@ -1,0 +1,25 @@
+# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
+# should NOT be excluded as they contain compiler settings and other important
+# information for Eclipse / Flash Builder.
+
+# PHP
+vendor/
+composer.phar
+*.cache
+*.log
+
+# Testing
+test_*.php
+phpunit.xml
+
+# Writable directories
+Writable*
+
+# IDE
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
